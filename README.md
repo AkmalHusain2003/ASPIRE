@@ -76,7 +76,7 @@ python run_sim.py input_sim.txt
 
 But if you are using the precomputed one, it will be:
 ```bash
-python run_sim.py --precompute input_sim_precompute.txt
+python run_sim.py --precomputed input_sim_precompute.txt
 ```
 
 ## Acknowledgements
