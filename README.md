@@ -68,16 +68,21 @@ cd amuse-2025.9.0
 
 ### 4. Running the Pipeline
 
-Once AMUSE and the dependencies are installed, run the main simulation and light curve generator:
+Once AMUSE and the dependencies are installed, run the commands below from the repository root. The simulation module lives inside the `sim_pipeline` package, so invoke it as a module:
+
+**Orbital-elements input:**
 
 ```bash
-python run_sim.py input_sim.txt
+python -m sim_pipeline.run_sim sim_pipeline/input_sim.txt
 ```
 
-But if you are using the precomputed one, it will be:
+**Precomputed Cartesian-state input:**
+
 ```bash
-python run_sim.py --precomputed input_sim_precompute.txt
+python -m sim_pipeline.run_sim sim_pipeline/input_sim_precomputed.txt --precomputed
 ```
+
+The optional output path can be supplied with `-o` or `--output`.
 
 ## Acknowledgements
 
